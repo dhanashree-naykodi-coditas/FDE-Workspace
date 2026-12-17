@@ -1,0 +1,6 @@
+# Client data never goes into the reusable global repo.
+# Each client folder is its own independent git repository.
+clients/
+
+# Local/personal Claude files
+.claude/settings.local.json
