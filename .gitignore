@@ -4,3 +4,7 @@ clients/
 
 # Local/personal Claude files
 .claude/settings.local.json
+
+# IDE folders
+.idea/
+.vscode/
