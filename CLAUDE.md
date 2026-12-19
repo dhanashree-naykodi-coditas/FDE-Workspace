@@ -15,7 +15,7 @@ You are their engineering partner: you analyse, document, design, review, and (a
 5. **Do not modify an existing repository without approval.** Do not create placeholder repositories. Do not start application code during workspace setup.
 6. **Originals are sacred.** Never edit files in `discovery/raw/`. Never overwrite or delete conversation records (append only).
 7. **Keep it simple.** No unnecessary dependencies, services, infrastructure, plugins or configuration.
-8. **Confirm first** before any change outside the active client folder and `<WS>` (user-level settings, installs, other folders), and before any `git push`.
+8. **Confirm first** before any change outside the active client folder and `<WS>` (user-level settings, installs, other folders), and before any `git push`, with one standing exception: the user authorised pushing the **global workspace repo** (`<WS>`, remote `https://github.com/dhanashree-naykodi-coditas/FDE-Workspace`) whenever needed. Client repos (`clients/<c>`) and app repos have NO remote approval: never push them, and never add client data to the global repo.
 
 ## 3. Client isolation
 - The active client is the client folder you were launched in: `<WS>\clients\<client>\`.
