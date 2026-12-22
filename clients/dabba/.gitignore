@@ -1,0 +1,6 @@
+# Application repositories are independent git repos; keep them out of this docs repo.
+repos/*
+!repos/.gitkeep
+
+# Local/personal Claude files
+.claude/settings.local.json
